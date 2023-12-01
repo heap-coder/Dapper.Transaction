@@ -4,7 +4,9 @@
     <TargetFramework>net5.0</TargetFramework>
     <AssemblyName>Dapper.Transaction</AssemblyName>
     <RootNamespace>Dapper.Transaction</RootNamespace>
-    <Version>2.0.143</Version>
+    <Version>2.1.24</Version>
+    <Copyright>ZZZ Projects Inc.</Copyright>
+    <Company>ZZZ Projects Inc.</Company>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
@@ -15,7 +17,7 @@
   <Import Project="..\Dapper.Transaction.Shared\Dapper.Transaction.Shared.projitems" Label="Shared" />
 
   <ItemGroup>
-    <PackageReference Include="Dapper" Version="2.0.143" />
+    <PackageReference Include="Dapper" Version="2.1.24" />
   </ItemGroup>
 
 </Project>
